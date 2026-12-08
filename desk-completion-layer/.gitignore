@@ -1,0 +1,34 @@
+# 柜台完善层：任何密钥、钱包、助记词、环境文件一律不进版本库
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.keystore
+*private*key*
+*secret*
+id_rsa*
+id_ed25519*
+
+# 钱包 / 助记词
+wallet.json
+*wallet*.json
+*keystore*.json
+*mnemonic*
+*seed-phrase*
+*seedphrase*
+seed.txt
+
+# 填好的工单与回执（模板保留，填好的内容不入库）
+briefs/filled/*
+!briefs/filled/README.md
+
+# 台账导出、日志、缓存
+ledger/
+*.log
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store

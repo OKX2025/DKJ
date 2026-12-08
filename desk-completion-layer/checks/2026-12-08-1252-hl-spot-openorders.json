@@ -1,0 +1,146 @@
+{
+  "ok": true,
+  "checked_at": "2026-12-08T04:52:26Z",
+  "checked_at_asia_shanghai": "2026-12-08T12:52:26+08:00",
+  "address_queried": "0x52c15ba219b9174cd2b34b1f280b11a84dbdd658",
+  "endpoint": "https://api.hyperliquid.xyz/info",
+  "read_only": true,
+  "not_an_order": true,
+  "key_material_used": false,
+  "queries": [
+    {
+      "type": "spotClearinghouseState",
+      "http_status": 200,
+      "ok": true
+    },
+    {
+      "type": "openOrders",
+      "http_status": 200,
+      "ok": true
+    },
+    {
+      "type": "frontendOpenOrders",
+      "http_status": 200,
+      "ok": true
+    }
+  ],
+  "spot": {
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "0.11316392",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "HYPE",
+        "token": 150,
+        "total": "0.005",
+        "hold": "0.0",
+        "entryNtl": "0.336665"
+      },
+      {
+        "coin": "UXPL",
+        "token": 343,
+        "total": "385.277105",
+        "hold": "0.0",
+        "entryNtl": "10.14153217"
+      },
+      {
+        "coin": "UMON",
+        "token": 383,
+        "total": "0.05234",
+        "hold": "0.0",
+        "entryNtl": "0.00041851"
+      },
+      {
+        "coin": "TREAD",
+        "token": 512,
+        "total": "0.00485579",
+        "hold": "0.0",
+        "entryNtl": "0.00672435"
+      },
+      {
+        "coin": "HXMR",
+        "token": 1339,
+        "total": "0.0304183039",
+        "hold": "0.0",
+        "entryNtl": "10.01342941"
+      }
+    ],
+    "tokenToAvailableAfterMaintenance": [
+      [
+        0,
+        "0.11316392"
+      ]
+    ]
+  },
+  "openOrders": [],
+  "frontendOpenOrders": [],
+  "summary": {
+    "spot_balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "0.11316392",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      },
+      {
+        "coin": "HYPE",
+        "token": 150,
+        "total": "0.005",
+        "hold": "0.0",
+        "entryNtl": "0.336665"
+      },
+      {
+        "coin": "UXPL",
+        "token": 343,
+        "total": "385.277105",
+        "hold": "0.0",
+        "entryNtl": "10.14153217"
+      },
+      {
+        "coin": "UMON",
+        "token": 383,
+        "total": "0.05234",
+        "hold": "0.0",
+        "entryNtl": "0.00041851"
+      },
+      {
+        "coin": "TREAD",
+        "token": 512,
+        "total": "0.00485579",
+        "hold": "0.0",
+        "entryNtl": "0.00672435"
+      },
+      {
+        "coin": "HXMR",
+        "token": 1339,
+        "total": "0.0304183039",
+        "hold": "0.0",
+        "entryNtl": "10.01342941"
+      }
+    ],
+    "usdc": {
+      "coin": "USDC",
+      "token": 0,
+      "total": "0.11316392",
+      "hold": "0.0",
+      "entryNtl": "0.0"
+    },
+    "uxpl": {
+      "coin": "UXPL",
+      "token": 343,
+      "total": "385.277105",
+      "hold": "0.0",
+      "entryNtl": "10.14153217"
+    },
+    "open_order_count": 0,
+    "frontend_open_order_count": 0,
+    "uxpl_open_order_count": 0,
+    "uxpl_frontend_open_order_count": 0,
+    "protection_note": "挂单数为 0 表示当前没有静止的保护单；本脚本只读，不会补挂任何单。"
+  }
+}
