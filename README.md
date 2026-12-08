@@ -15,6 +15,7 @@
 | [`desk-completion-layer/docs/brain-for-seats.md`](desk-completion-layer/docs/brain-for-seats.md) | **大脑**：HyperGrok 十七个技能和七个角色提示。插件装在 Build VM，不进本仓库 |
 | [`desk-completion-layer/docs/boundaries.md`](desk-completion-layer/docs/boundaries.md) | 硬边界：无密钥、不翻 live、不启 signer、不下单 |
 | [`desk-completion-layer/docs/grok-build.md`](desk-completion-layer/docs/grok-build.md) | 下一次 Build 的开工清单 |
+| [`desk-completion-layer/docs/zdjy-manual-protect-gap.md`](desk-completion-layer/docs/zdjy-manual-protect-gap.md) | zdjy 手动挂保护缺口（BUILD-20261208-PROTECT-UI）。无前端源时用人的清单和阻塞口径；本文不是交易放行 |
 
 真金路径仍是页面柜台。本仓库里的脚本只读 Hyperliquid 公共 `/info`，不下单。
 

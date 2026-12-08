@@ -1,0 +1,25 @@
+# 全仓库：密钥、钱包、助记词、环境文件不进版本库。
+# desk-completion-layer/.gitignore 继续覆盖该目录；这里补仓库根上的同名文件。
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.keystore
+*private*key*
+*secret*
+id_rsa*
+id_ed25519*
+
+wallet
+wallet.json
+wallet.*
+*wallet*.json
+*keystore*.json
+*mnemonic*
+seed
+seed.txt
+seed.*
+*seed-phrase*
+*seedphrase*
