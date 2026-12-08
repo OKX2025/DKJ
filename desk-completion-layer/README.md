@@ -16,6 +16,7 @@
 | `docs/build-for-seats.md` | 每个席位 bot：Build 是什么、仓库完整 URL、允许 / 禁止、怎么交给多空界或首席 |
 | `docs/brain-for-seats.md` | 大脑：HyperGrok 十七个技能和七个角色；插件安装在 Build VM，不进本仓库 |
 | `docs/grok-build.md` | 之后如何用 Grok Build 迭代；GitHub DKJ 是远程正本 |
+| `docs/zdjy-manual-protect-gap.md` | zdjy 手动挂保护缺口（BUILD-20261208-PROTECT-UI）：无前端源时的人工清单与阻塞口径 |
 | `briefs/page-ticket-template.md` | 页面队工单、页面回执、Bot 发送记录三分模板 |
 | `briefs/copy-fomo-watch-ops.md` | Copy / fomo 只读观察规程（LEAD / BLIND / NOISE） |
 | `briefs/uxpl-protect-readback.md` | UXPL 现货保护建议（只读，不发单） |

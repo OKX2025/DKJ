@@ -46,6 +46,7 @@ Origin 命名空间仍可能是空的。此前本账号没有可用命名空间�
 
 ## 4. 可继续补的方向（只建议）
 
+- zdjy 手动挂保护：本仓库没有 zdjy 前端源。缺口、人工操作清单和阻塞口径在 `docs/zdjy-manual-protect-gap.md`（工单 BUILD-20261208-PROTECT-UI）。前端源进入 Build 能读的仓库之前，不写 reduce / 保护卖入口方案，也不要 Build 代挂保护。
 - 在只读脚本里加 `historicalOrders` 摘要，用来发现“交易所侧有执行方在反复下单”的情况（本次 12:51 HXMR 换仓就是这样发现的）。加之前先确认不扩大到任何写接口。
 - 把页面工单模板做成台账可直接追加的空白表。
 - 远程正本已是 GitHub https://github.com/OKX2025/DKJ 。Origin 仍可能为空，不要另建仓库。席位交接见 `docs/build-for-seats.md`。可见性仍按 `docs/boundaries.md` §4，由首席保持或改为私有。

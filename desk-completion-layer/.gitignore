@@ -11,14 +11,18 @@
 id_rsa*
 id_ed25519*
 
-# 钱包 / 助记词
+# 钱包 / 助记词（含无扩展名的 wallet / seed，便于 git check-ignore）
+wallet
 wallet.json
+wallet.*
 *wallet*.json
 *keystore*.json
 *mnemonic*
+seed
+seed.txt
+seed.*
 *seed-phrase*
 *seedphrase*
-seed.txt
 
 # 填好的工单与回执（模板保留，填好的内容不入库）
 briefs/filled/*
