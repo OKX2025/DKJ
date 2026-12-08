@@ -103,6 +103,7 @@ HyperGrok 的七个角色**不是**多空界席位表。侦察、信号、主力
 - **翻 live**：不改 PumpGrok `[live] enabled`，不设 `PUMPGROK_LIVE_ENABLE`，不写 live 确认记录，不启动 signer。
 - **常设授权当批准**：standing mandate 不是批准。每一笔仍要用户按工单号批准。
 - **静默发单**：不调用 `/exchange`，不下单、不撤单、不改杠杆。加载了 `hyperliquid-orders` 或 Execution Trader 提示，也不等于可以发送。
+- **技术缺口**：交给本仓库 Cloud Agent（完整 URL https://github.com/OKX2025/DKJ），不交给交易发送。评分不等于放行。不碰密钥。例：`docs/manual-protect-ui-gap.md`（`BUILD-20261208-PROTECT-UI`，默认方案 B）。
 
 本层脚本 `scripts/readonly_hl_spot_check.py` 只打公共 `https://api.hyperliquid.xyz/info`。
 
@@ -131,4 +132,4 @@ Hands and eyes are Grok Build (Cloud Agent) on https://github.com/OKX2025/DKJ: c
 
 On 2026-12-08 this Build VM installed Grok CLI 1.0.106 and then `grok plugin install galleonlabs/hypergrok-trading-desk@v1.10.2 --trust`. Exit 0. Stdout: `Installed 1 plugin(s) from galleonlabs/hypergrok-trading-desk@v1.10.2: hypergrok`. Checkout is tag `v1.10.2` (`e9f32dd8ea58749780257cb688b5765762ff61e7`), 17 skill directories and 7 agent files, under `~/.grok/`, not in this repo. A new VM does not inherit it.
 
-Bot seats already have shared `desk-*` skills. Build must not contradict the seat charter or per-ticket human approval. Forbidden: secrets, live flips, treating a standing mandate as approval, and silent order sends. Seats ask 多空界 or 首席 to launch or reply, with the ticket id and the outcome. Do not say a PR is merged until checks say so.
+Bot seats already have shared `desk-*` skills. Build must not contradict the seat charter or per-ticket human approval. Forbidden: secrets, live flips, treating a standing mandate as approval, and silent order sends. Technical gaps escalate to Cloud Agent on this repo; a score is not clearance. Seats ask 多空界 or 首席 to launch or reply, with the ticket id and the outcome. Do not say a PR is merged until checks say so.

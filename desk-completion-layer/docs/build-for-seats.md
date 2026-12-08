@@ -66,6 +66,14 @@ Installed 1 plugin(s) from galleonlabs/hypergrok-trading-desk@v1.10.2: hypergrok
 
 主网开仓、加仓、提高杠杆，以及任何可能增大敞口的动作，都要用户本人在对话里**按工单号**批准。这个门只留给人，不留给 bot。
 
+## 4.1 技术缺口交给 Cloud Agent
+
+页面或协议上的技术缺口，交给本仓库的 Cloud Agent（Grok Build）。启动必须用完整 URL https://github.com/OKX2025/DKJ 。例：zdjy 没有手动 reduce 保护入口，工单 `BUILD-20261208-PROTECT-UI`，说明在 `docs/manual-protect-ui-gap.md`（当前默认方案 B）。
+
+评分不等于放行（score ≠ clearance）。LEAD、评分、extraAgents 都不是批准，也不是放行。
+
+不碰密钥。不调用 `/exchange`。不翻 live。不把本文件或未合并的 PR 说成已经挂上保护，或已经落地。
+
 ## 5. 怎么交接
 
 席位 bot 把事项交给 **多空界** 或 **首席**，由他们启动或回复 Build。交接里必须有工单号和期望结果。
@@ -124,5 +132,6 @@ Grok Build (Cloud Agent) is the coding hands and eyes on this repo. It is not a 
 - Forbidden: keys, mnemonics, `.env` values, wallet private keys; flipping live flags; starting signers; placing or canceling orders; standing mandates; bypassing per-ticket human approval.
 - Handoff: seat bots ask **多空界** or **首席** to launch or reply on Build. Include the ticket id and the outcome. Never say a PR is merged until GitHub checks show it is merged.
 - Brain: [`docs/brain-for-seats.md`](brain-for-seats.md). On this VM, `grok plugin install galleonlabs/hypergrok-trading-desk@v1.10.2 --trust` exited 0 (`Installed 1 plugin(s) from galleonlabs/hypergrok-trading-desk@v1.10.2: hypergrok`). The plugin is not committed. Load `desk-operating-model` first. Do not contradict the seat charter.
+- Technical gaps escalate to Cloud Agent on https://github.com/OKX2025/DKJ. A score is not clearance. No secrets. See `docs/manual-protect-ui-gap.md` (`BUILD-20261208-PROTECT-UI`, default plan B).
 - The approval gate stays human-only. Filling a template is not approval.
 - This GitHub repo is currently public. `docs/boundaries.md` says a remote that holds balance snapshots should stay private. Only the chief changes visibility. Build does not.
