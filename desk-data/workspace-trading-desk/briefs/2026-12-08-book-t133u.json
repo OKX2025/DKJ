@@ -1,0 +1,164 @@
+{
+  "pulled_utc": "2026-12-08T07:53:39Z",
+  "pulled_local": "2026-12-08 15:53:39 Asia/Shanghai",
+  "network": "mainnet",
+  "endpoint": "https://api.hyperliquid.xyz/info",
+  "account": "0x52C15ba219b9174cd2b34B1F280B11a84Dbdd658",
+  "userAbstraction": "unifiedAccount",
+  "margin_summary": {
+    "accountValue": "0.0",
+    "totalNtlPos": "0.0",
+    "totalRawUsd": "0.0",
+    "totalMarginUsed": "0.0"
+  },
+  "withdrawable": "0.0",
+  "open_positions": [],
+  "spot_nonzero": [
+    {
+      "coin": "USDC",
+      "token": 0,
+      "total": "9.89219789",
+      "hold": "0.0",
+      "entryNtl": "0.0"
+    },
+    {
+      "coin": "HYPE",
+      "token": 150,
+      "total": "0.005",
+      "hold": "0.0",
+      "entryNtl": "0.336665"
+    },
+    {
+      "coin": "BASED",
+      "token": 339,
+      "total": "0.042296",
+      "hold": "0.0",
+      "entryNtl": "0.00160883"
+    },
+    {
+      "coin": "UXPL",
+      "token": 343,
+      "total": "378.122888",
+      "hold": "0.0",
+      "entryNtl": "10.01600891"
+    },
+    {
+      "coin": "UMON",
+      "token": 383,
+      "total": "0.05234",
+      "hold": "0.0",
+      "entryNtl": "0.00041851"
+    },
+    {
+      "coin": "TREAD",
+      "token": 512,
+      "total": "0.00485579",
+      "hold": "0.0",
+      "entryNtl": "0.00672435"
+    },
+    {
+      "coin": "HXMR",
+      "token": 1339,
+      "total": "0.000007601",
+      "hold": "0.0",
+      "entryNtl": "0.00250834"
+    }
+  ],
+  "open_order_count": 0,
+  "open_orders_slim": [],
+  "extra_agents_slim": [
+    {
+      "name": "dkj-115c94",
+      "address": "0x341ca23015dc3b62fa8651cad281f273b698124b",
+      "validUntil": 1810020627853
+    },
+    {
+      "name": "dkj-379a08",
+      "address": "0x379a08e42e24c67381651eb187226be57440eb6e",
+      "validUntil": 1802847941276
+    },
+    {
+      "name": "dkj-7105f2",
+      "address": "0x7105f27d0027b309a92b1f20b02542eb992fd370",
+      "validUntil": 1802848074006
+    }
+  ],
+  "portfolio_summary": {
+    "day": {
+      "vlm": "332.2",
+      "accountValue_first": [
+        1796625600027,
+        "21.723237"
+      ],
+      "accountValue_last": [
+        1796716426619,
+        "20.206455"
+      ],
+      "pnl_first": [
+        1796625600027,
+        "0.0"
+      ],
+      "pnl_last": [
+        1796716426619,
+        "-1.516782"
+      ]
+    },
+    "week": {
+      "vlm": "2486.81",
+      "accountValue_first": [
+        1796098800053,
+        "15.09854"
+      ],
+      "accountValue_last": [
+        1796716426619,
+        "20.206455"
+      ],
+      "pnl_first": [
+        1796098800053,
+        "0.0"
+      ],
+      "pnl_last": [
+        1796716426619,
+        "-15.342085"
+      ]
+    },
+    "month": {
+      "vlm": "4869.97",
+      "accountValue_first": [
+        1794094800056,
+        "0.198135"
+      ],
+      "accountValue_last": [
+        1796716426619,
+        "20.206455"
+      ],
+      "pnl_first": [
+        1794094800056,
+        "0.0"
+      ],
+      "pnl_last": [
+        1796716426619,
+        "-34.44168"
+      ]
+    },
+    "allTime": {
+      "vlm": "56196.96",
+      "accountValue_first": [
+        1786573200029,
+        "0.0"
+      ],
+      "accountValue_last": [
+        1796716426619,
+        "20.206455"
+      ],
+      "pnl_first": [
+        1786573200029,
+        "0.0"
+      ],
+      "pnl_last": [
+        1796716426619,
+        "-77.523545"
+      ]
+    }
+  }
+}

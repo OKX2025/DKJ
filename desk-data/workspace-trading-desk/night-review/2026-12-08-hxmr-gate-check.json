@@ -1,0 +1,47 @@
+{
+  "time_asia_shanghai": "2026-12-08 14:04:50",
+  "balances_nonzero": [
+    {
+      "coin": "USDC",
+      "total": "9.97726585",
+      "hold": "0.0",
+      "entryNtl": "0.0"
+    },
+    {
+      "coin": "HYPE",
+      "total": "0.005",
+      "hold": "0.0",
+      "entryNtl": "0.336665"
+    },
+    {
+      "coin": "UXPL",
+      "total": "0.077105",
+      "hold": "0.0",
+      "entryNtl": "0.00202961"
+    },
+    {
+      "coin": "UMON",
+      "total": "0.05234",
+      "hold": "0.0",
+      "entryNtl": "0.00041851"
+    },
+    {
+      "coin": "TREAD",
+      "total": "0.00485579",
+      "hold": "0.0",
+      "entryNtl": "0.00672435"
+    },
+    {
+      "coin": "HXMR",
+      "total": "0.030477601",
+      "hold": "0.0",
+      "entryNtl": "10.05768609"
+    }
+  ],
+  "frontendOpenOrders_count": 0,
+  "openOrders_count": 0,
+  "frontendOpenOrders": [],
+  "openOrders": [],
+  "perp_accountValue": "0.0",
+  "perp_positions": []
+}

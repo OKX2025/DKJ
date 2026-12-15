@@ -1,0 +1,13 @@
+10:08:43 @210 Sell limit 0.025573 fill 0.025824 implied ref≈0.02583131 
+10:20:57 @1193 Sell limit 320.77 fill 323.51 implied ref≈324.0101 
+10:23:05 @243 Buy limit 0.0082306 fill 0.0079907 implied ref≈0.008149109 
+10:23:33 @243 Sell limit 0.0078111 fill 0.0079 implied ref≈0.00789 
+11:23:05 @210 Buy limit 0.026677 fill 0.026384 implied ref≈0.02641287 
+12:24:21 @210 Sell limit 0.025751 fill 0.026008 implied ref≈0.02601111 
+12:44:43 @210 Buy limit 0.02654 fill 0.026305 implied ref≈0.02627723 candle o/h/l/c 0.026305/0.026305/0.026305/0.026305
+12:51:04 @1193 Buy limit 331.9 fill 328.97 implied ref≈328.6139 candle o/h/l/c 328.97/328.97/328.64/328.64
+12:59:15 @1193 Sell limit 328.92 fill 332.36 implied ref≈332.2424 candle o/h/l/c 331.81/332.76/331.81/332.76
+12:59:32 @1193 Buy limit 335.7 fill 332.76 implied ref≈332.3762 candle o/h/l/c 331.81/332.76/331.81/332.76
+13:34:04 @1193 Sell limit 325.05 fill 328.34 implied ref≈328.3333 candle o/h/l/c 328.34/329.78/328.34/329.78
+13:34:15 @210 Sell limit 0.025632 fill 0.025887 implied ref≈0.02589091 candle o/h/l/c 0.025887/0.025891/0.025887/0.025891
+13:34:29 @1193 Buy limit 331.87 fill 329.78 implied ref≈328.5842 candle o/h/l/c 328.34/329.78/328.34/329.78

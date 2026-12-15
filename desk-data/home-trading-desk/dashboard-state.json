@@ -1,0 +1,40 @@
+{
+  "server_time": "2026-12-08T10:18:19+08:00",
+  "wallet": {
+    "address": "AWMiMB9SfSouBX9UAHeFwXjS6vtfWDaPHY18CVH2UL8b",
+    "sol": 0.223666283,
+    "usdc": 0.0,
+    "updated_at": "2026-12-08T10:17:25+08:00",
+    "error": "USDC 查询失败: RPC getTokenAccountsByOwner failed: URLError: <urlopen error _ssl.c:1012: The handshake operation timed out> (https://api.mainnet-beta.solana.com)"
+  },
+  "focus": "EU1hdB3xeHokvHWtPq66FA8o2mJjhWbns3osZbAEZyp7",
+  "token_count": 40,
+  "sources": {
+    "geckoterminal_new_pools": {
+      "ok": true,
+      "error": null,
+      "updated_at": "2026-12-08T10:18:12+08:00"
+    },
+    "dexscreener": {
+      "ok": true,
+      "error": null,
+      "updated_at": "2026-12-08T10:18:12+08:00"
+    },
+    "solana_rpc": {
+      "ok": true,
+      "error": null,
+      "updated_at": "2026-12-08T10:17:25+08:00"
+    },
+    "ohlcv": {
+      "ok": true,
+      "error": null,
+      "updated_at": "2026-12-08T10:18:19+08:00"
+    }
+  },
+  "mode": {
+    "label": "实盘行情 / 研究 — 未开闸",
+    "live_trading": false,
+    "live_flag": false,
+    "note": "只读公共行情与公开余额；买入需人工批准；当前不会发送链上交易。"
+  }
+}

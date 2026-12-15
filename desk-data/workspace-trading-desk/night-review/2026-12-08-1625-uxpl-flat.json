@@ -1,0 +1,84 @@
+{
+  "time": "2026-12-08 16:30:21",
+  "balances": [
+    {
+      "coin": "USDC",
+      "total": "19.77211293",
+      "hold": "0.0"
+    },
+    {
+      "coin": "HYPE",
+      "total": "0.005",
+      "hold": "0.0"
+    },
+    {
+      "coin": "BASED",
+      "total": "0.042296",
+      "hold": "0.0"
+    },
+    {
+      "coin": "UXPL",
+      "total": "0.022888",
+      "hold": "0.0"
+    },
+    {
+      "coin": "UMON",
+      "total": "0.05234",
+      "hold": "0.0"
+    },
+    {
+      "coin": "TREAD",
+      "total": "0.00485579",
+      "hold": "0.0"
+    },
+    {
+      "coin": "HXMR",
+      "total": "0.000007601",
+      "hold": "0.0"
+    }
+  ],
+  "frontend_n": 0,
+  "oid_628997152465": [
+    {
+      "coin": "@210",
+      "px": "0.026148",
+      "sz": "378.1",
+      "side": "A",
+      "time": 1796718319864,
+      "startPosition": "378.122888",
+      "dir": "Sell",
+      "closedPnl": "-0.12884383",
+      "hash": "0xbb2044f495b2a5ecbc9a044a7f9f3202017100da30b5c4be5ee8f04754b67fd7",
+      "oid": 628997152465,
+      "crossed": true,
+      "fee": "0.00664376",
+      "tid": 1067677768407310,
+      "feeToken": "USDC",
+      "twapId": null
+    }
+  ],
+  "uxpl_recent": [
+    {
+      "time": 1796716316253,
+      "coin": "@210",
+      "side": "B",
+      "sz": "378.3",
+      "px": "0.026471",
+      "oid": 628976923563,
+      "closedPnl": "0.0",
+      "fee": "0.254217",
+      "dir": "Buy"
+    },
+    {
+      "time": 1796718319864,
+      "coin": "@210",
+      "side": "A",
+      "sz": "378.1",
+      "px": "0.026148",
+      "oid": 628997152465,
+      "closedPnl": "-0.12884383",
+      "fee": "0.00664376",
+      "dir": "Sell"
+    }
+  ]
+}

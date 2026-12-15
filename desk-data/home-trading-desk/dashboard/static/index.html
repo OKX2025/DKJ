@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>交易台</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="title">交易台</div>
+      <div class="mode" id="modeLabel">加载中…</div>
+    </div>
+    <div class="meta">
+      <div class="pill" id="clock">—</div>
+      <div class="pill" id="walletBal">钱包 —</div>
+      <div class="pill muted" id="capPill">单笔上限 —</div>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="panel wheel-panel">
+      <div class="panel-h">
+        <h2>十席流水线</h2>
+        <span class="sub" id="focusSymbol">未选中</span>
+      </div>
+      <div class="wheel-wrap">
+        <canvas id="wheel" width="420" height="420" aria-label="席位轮盘"></canvas>
+        <div class="wheel-center" id="wheelCenter">
+          <div class="wc-dec" id="decisionBadge">—</div>
+          <div class="wc-sym" id="wheelSym">—</div>
+        </div>
+      </div>
+      <ul class="seat-list" id="seatList"></ul>
+    </section>
+
+    <section class="panel chart-panel">
+      <div class="panel-h">
+        <h2>1 分钟 K 线</h2>
+        <span class="sub" id="chartMeta">真实价格 · 无成交则不标买卖点</span>
+      </div>
+      <canvas id="chart" width="760" height="360"></canvas>
+      <div class="chart-err" id="chartErr"></div>
+      <div class="token-strip" id="tokenStrip"></div>
+    </section>
+
+    <section class="panel action-panel">
+      <div class="panel-h">
+        <h2>动作面板</h2>
+        <span class="sub">不会自动下单</span>
+      </div>
+      <div class="token-block">
+        <div class="tok-name" id="tokName">—</div>
+        <div class="tok-mint" id="tokMint">—</div>
+        <div class="tok-px" id="tokPx">价格 —</div>
+        <a class="tok-link" id="tokLink" href="#" target="_blank" rel="noopener">打开行情源</a>
+      </div>
+      <div class="checks" id="checks"></div>
+      <div class="decision-row">
+        <span>结论</span>
+        <strong id="decisionText">—</strong>
+      </div>
+      <p class="note" id="buyNote">买入需要稍后人工批准；本看板不会发送链上交易。</p>
+      <div class="actions">
+        <button type="button" class="btn ghost" data-action="SKIP">跳过 SKIP</button>
+        <button type="button" class="btn danger" data-action="BUY" title="未开闸">买入（需批准）</button>
+        <button type="button" class="btn warn" data-action="SELL" title="未开闸">卖出（需批准）</button>
+        <button type="button" class="btn" data-action="STOP" title="未开闸">停止</button>
+      </div>
+      <div class="action-msg" id="actionMsg"></div>
+      <div class="sources" id="sources"></div>
+    </section>
+
+    <section class="panel log-panel">
+      <div class="panel-h">
+        <h2>流水日志</h2>
+        <span class="sub">$ tail -f wheel.log（真实决策）</span>
+      </div>
+      <pre id="logView" class="log"></pre>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span id="footerNote">实盘行情只读 · 研究模式 · live=false</span>
+    <span id="cycleInfo"></span>
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

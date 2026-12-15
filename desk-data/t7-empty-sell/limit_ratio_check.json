@@ -1,0 +1,1262 @@
+[
+ [
+  "12-16 01:06:12",
+  "@210",
+  "A",
+  "0.023004",
+  "0.023212",
+  0.99104,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 01:05:19",
+  "@210",
+  "A",
+  "0.023013",
+  "0.023212",
+  0.99143,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 01:04:02",
+  "@210",
+  "A",
+  "0.023036",
+  "0.023277",
+  0.98965,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 01:03:16",
+  "@210",
+  "A",
+  "0.023053",
+  "0.023277",
+  0.99038,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 01:02:31",
+  "@210",
+  "A",
+  "0.023046",
+  "0.023277",
+  0.99008,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 01:01:27",
+  "@210",
+  "A",
+  "0.023075",
+  "0.023261",
+  0.992,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 01:00:26",
+  "@210",
+  "A",
+  "0.023094",
+  "0.023376",
+  0.98794,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:59:26",
+  "@210",
+  "A",
+  "0.023164",
+  "0.023376",
+  0.99093,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:58:29",
+  "@210",
+  "A",
+  "0.023207",
+  "0.023409",
+  0.99137,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:56:47",
+  "@272",
+  "A",
+  "605.82",
+  "612.6",
+  0.98893,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:55:52",
+  "@272",
+  "A",
+  "606.95",
+  "613.99",
+  0.98853,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:54:59",
+  "@272",
+  "A",
+  "606.75",
+  "613.99",
+  0.98821,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:51:36",
+  "@272",
+  "A",
+  "606.56",
+  "613.99",
+  0.9879,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:51:19",
+  "@272",
+  "A",
+  "606.41",
+  "613.99",
+  0.98765,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:51:07",
+  "@272",
+  "A",
+  "605.45",
+  "613.99",
+  0.98609,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:50:55",
+  "@272",
+  "A",
+  "605.45",
+  "611.77",
+  0.98967,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:50:43",
+  "@272",
+  "A",
+  "605.45",
+  "611.77",
+  0.98967,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:50:31",
+  "@272",
+  "A",
+  "605.45",
+  "611.77",
+  0.98967,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:50:18",
+  "@272",
+  "A",
+  "604.34",
+  "611.77",
+  0.98785,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:50:07",
+  "@272",
+  "A",
+  "604.34",
+  "611.77",
+  0.98785,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:49:55",
+  "@272",
+  "A",
+  "604.34",
+  "611.0",
+  0.9891,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:49:43",
+  "@272",
+  "A",
+  "604.34",
+  "611.0",
+  0.9891,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:49:30",
+  "@272",
+  "A",
+  "604.63",
+  "611.0",
+  0.98957,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:49:18",
+  "@272",
+  "A",
+  "604.63",
+  "611.0",
+  0.98957,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:49:07",
+  "@272",
+  "A",
+  "604.63",
+  "611.0",
+  0.98957,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:48:54",
+  "@272",
+  "A",
+  "604.63",
+  "611.0",
+  0.98957,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:48:42",
+  "@272",
+  "A",
+  "604.1",
+  "611.0",
+  0.98871,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:48:29",
+  "@272",
+  "A",
+  "604.1",
+  "611.0",
+  0.98871,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:48:16",
+  "@272",
+  "A",
+  "604.47",
+  "611.0",
+  0.98931,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:48:03",
+  "@272",
+  "A",
+  "604.47",
+  "611.0",
+  0.98931,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:47:51",
+  "@272",
+  "A",
+  "604.24",
+  "610.07",
+  0.99044,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:47:38",
+  "@272",
+  "A",
+  "604.24",
+  "610.07",
+  0.99044,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:47:25",
+  "@272",
+  "A",
+  "603.75",
+  "610.07",
+  0.98964,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:47:13",
+  "@272",
+  "A",
+  "602.24",
+  "610.07",
+  0.98717,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:47:00",
+  "@272",
+  "A",
+  "602.24",
+  "610.07",
+  0.98717,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:46:47",
+  "@272",
+  "A",
+  "602.03",
+  "611.45",
+  0.98459,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:46:34",
+  "@272",
+  "A",
+  "602.0",
+  "611.45",
+  0.98454,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:46:23",
+  "@272",
+  "A",
+  "601.66",
+  "611.45",
+  0.98399,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:46:09",
+  "@272",
+  "A",
+  "602.74",
+  "611.45",
+  0.98576,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:45:56",
+  "@272",
+  "A",
+  "602.74",
+  "611.45",
+  0.98576,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:45:44",
+  "@272",
+  "A",
+  "602.71",
+  "611.45",
+  0.98571,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:45:32",
+  "@272",
+  "A",
+  "606.31",
+  "611.45",
+  0.99159,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:45:19",
+  "@272",
+  "A",
+  "606.31",
+  "611.45",
+  0.99159,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:45:07",
+  "@272",
+  "A",
+  "603.07",
+  "611.45",
+  0.98629,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:44:54",
+  "@272",
+  "A",
+  "603.07",
+  "609.81",
+  0.98895,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:44:43",
+  "@272",
+  "A",
+  "603.07",
+  "609.81",
+  0.98895,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:44:30",
+  "@272",
+  "A",
+  "603.07",
+  "609.81",
+  0.98895,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:17:54",
+  "@272",
+  "A",
+  "603.07",
+  "609.59",
+  0.9893,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:17:42",
+  "@272",
+  "A",
+  "603.01",
+  "609.59",
+  0.98921,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:17:28",
+  "@272",
+  "A",
+  "602.96",
+  "609.59",
+  0.98912,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:17:16",
+  "@210",
+  "A",
+  "0.02342",
+  "0.023632",
+  0.99103,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:17:04",
+  "@272",
+  "A",
+  "603.18",
+  "609.59",
+  0.98948,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:16:51",
+  "@272",
+  "A",
+  "602.65",
+  "608.68",
+  0.99009,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:16:39",
+  "@272",
+  "A",
+  "602.65",
+  "608.68",
+  0.99009,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:16:26",
+  "@272",
+  "A",
+  "602.65",
+  "608.68",
+  0.99009,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:16:14",
+  "@272",
+  "A",
+  "602.65",
+  "608.68",
+  0.99009,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:16:01",
+  "@272",
+  "A",
+  "602.65",
+  "608.68",
+  0.99009,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:15:49",
+  "@272",
+  "A",
+  "602.65",
+  "608.14",
+  0.99097,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:15:36",
+  "@272",
+  "A",
+  "602.65",
+  "608.14",
+  0.99097,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:15:24",
+  "@272",
+  "A",
+  "602.65",
+  "608.14",
+  0.99097,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:15:12",
+  "@272",
+  "A",
+  "603.16",
+  "608.14",
+  0.99181,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:14:58",
+  "@272",
+  "A",
+  "603.16",
+  "609.37",
+  0.98981,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:14:45",
+  "@272",
+  "A",
+  "603.2",
+  "609.37",
+  0.98987,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:14:33",
+  "@272",
+  "A",
+  "604.07",
+  "609.37",
+  0.9913,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:14:21",
+  "@272",
+  "A",
+  "603.9",
+  "609.37",
+  0.99102,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:14:09",
+  "@272",
+  "A",
+  "603.9",
+  "609.37",
+  0.99102,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:13:56",
+  "@272",
+  "A",
+  "604.49",
+  "610.7",
+  0.98983,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:13:44",
+  "@272",
+  "A",
+  "604.16",
+  "610.7",
+  0.98929,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:13:32",
+  "@272",
+  "A",
+  "604.0",
+  "610.7",
+  0.98903,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:13:20",
+  "@272",
+  "A",
+  "603.88",
+  "610.7",
+  0.98883,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:13:07",
+  "@272",
+  "A",
+  "603.51",
+  "610.7",
+  0.98823,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:12:55",
+  "@272",
+  "A",
+  "603.51",
+  "609.87",
+  0.98957,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:12:43",
+  "@272",
+  "A",
+  "603.5",
+  "609.87",
+  0.98956,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:12:31",
+  "@272",
+  "A",
+  "602.46",
+  "609.87",
+  0.98785,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:12:19",
+  "@272",
+  "A",
+  "602.46",
+  "609.87",
+  0.98785,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:11:57",
+  "@272",
+  "A",
+  "601.86",
+  "608.03",
+  0.98985,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:11:42",
+  "@272",
+  "A",
+  "602.29",
+  "608.03",
+  0.99056,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:11:30",
+  "@272",
+  "A",
+  "602.53",
+  "608.03",
+  0.99095,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:11:17",
+  "@272",
+  "A",
+  "602.53",
+  "608.03",
+  0.99095,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:11:04",
+  "@272",
+  "A",
+  "602.53",
+  "608.03",
+  0.99095,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-16 00:10:51",
+  "@272",
+  "A",
+  "602.53",
+  "608.44",
+  0.99029,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:50:21",
+  "@272",
+  "A",
+  "602.53",
+  "611.41",
+  0.98548,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:50:09",
+  "@272",
+  "A",
+  "602.53",
+  "611.41",
+  0.98548,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:49:56",
+  "@272",
+  "A",
+  "602.92",
+  "608.56",
+  0.99073,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:49:43",
+  "@272",
+  "A",
+  "604.31",
+  "608.56",
+  0.99302,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:49:30",
+  "@272",
+  "A",
+  "604.31",
+  "608.56",
+  0.99302,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:49:17",
+  "@272",
+  "A",
+  "602.46",
+  "608.56",
+  0.98998,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:49:06",
+  "@272",
+  "A",
+  "602.46",
+  "608.56",
+  0.98998,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:48:54",
+  "@272",
+  "A",
+  "602.93",
+  "608.99",
+  0.99005,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:48:40",
+  "@272",
+  "A",
+  "602.39",
+  "608.99",
+  0.98916,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:48:28",
+  "@272",
+  "A",
+  "602.38",
+  "608.99",
+  0.98915,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:48:17",
+  "@272",
+  "A",
+  "600.58",
+  "608.99",
+  0.98619,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:48:05",
+  "@272",
+  "A",
+  "600.58",
+  "608.99",
+  0.98619,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:47:51",
+  "@272",
+  "A",
+  "600.58",
+  "607.44",
+  0.98871,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:47:38",
+  "@272",
+  "A",
+  "600.99",
+  "607.44",
+  0.98938,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:47:27",
+  "@272",
+  "A",
+  "601.71",
+  "607.44",
+  0.99057,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:47:14",
+  "@272",
+  "A",
+  "601.71",
+  "607.44",
+  0.99057,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:47:02",
+  "@272",
+  "A",
+  "602.91",
+  "607.44",
+  0.99254,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:46:50",
+  "@272",
+  "A",
+  "602.91",
+  "608.0",
+  0.99163,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:46:38",
+  "@272",
+  "A",
+  "603.67",
+  "608.0",
+  0.99288,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:46:26",
+  "@272",
+  "A",
+  "604.07",
+  "608.0",
+  0.99354,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:46:14",
+  "@272",
+  "A",
+  "604.07",
+  "608.0",
+  0.99354,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:46:02",
+  "@272",
+  "A",
+  "604.07",
+  "608.0",
+  0.99354,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:45:49",
+  "@272",
+  "A",
+  "604.07",
+  "610.8",
+  0.98898,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:45:37",
+  "@272",
+  "A",
+  "604.5",
+  "610.8",
+  0.98969,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:45:25",
+  "@272",
+  "A",
+  "604.5",
+  "610.8",
+  0.98969,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:45:14",
+  "@272",
+  "A",
+  "604.33",
+  "610.8",
+  0.98941,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:45:01",
+  "@272",
+  "A",
+  "604.71",
+  "610.8",
+  0.99003,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:44:50",
+  "@272",
+  "A",
+  "604.71",
+  "610.8",
+  0.99003,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:44:37",
+  "@272",
+  "A",
+  "604.28",
+  "610.8",
+  0.98933,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:44:24",
+  "@272",
+  "A",
+  "604.1",
+  "610.8",
+  0.98903,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:43:27",
+  "@272",
+  "A",
+  "604.36",
+  "610.21",
+  0.99041,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:21:09",
+  "@272",
+  "A",
+  "595.22",
+  "604.25",
+  0.98506,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:20:57",
+  "@272",
+  "A",
+  "595.22",
+  "601.29",
+  0.98991,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:20:45",
+  "@272",
+  "A",
+  "594.65",
+  "601.29",
+  0.98896,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:20:33",
+  "@272",
+  "A",
+  "594.51",
+  "601.29",
+  0.98872,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:20:21",
+  "@272",
+  "A",
+  "594.44",
+  "601.29",
+  0.98861,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:20:09",
+  "@272",
+  "A",
+  "593.8",
+  "601.29",
+  0.98754,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:19:57",
+  "@272",
+  "A",
+  "593.8",
+  "599.08",
+  0.99119,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:19:45",
+  "@272",
+  "A",
+  "594.46",
+  "599.08",
+  0.99229,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:19:33",
+  "@272",
+  "A",
+  "595.34",
+  "599.08",
+  0.99376,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:19:21",
+  "@272",
+  "A",
+  "595.13",
+  "599.08",
+  0.99341,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:19:08",
+  "@272",
+  "A",
+  "595.13",
+  "599.08",
+  0.99341,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:18:56",
+  "@272",
+  "A",
+  "595.13",
+  "601.38",
+  0.98961,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:18:43",
+  "@272",
+  "A",
+  "594.68",
+  "601.38",
+  0.98886,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:18:31",
+  "@272",
+  "A",
+  "594.14",
+  "601.38",
+  0.98796,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:18:19",
+  "@272",
+  "A",
+  "594.14",
+  "601.38",
+  0.98796,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:18:07",
+  "@272",
+  "A",
+  "593.38",
+  "601.38",
+  0.9867,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:17:54",
+  "@272",
+  "A",
+  "592.96",
+  "599.04",
+  0.98985,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:17:41",
+  "@1059",
+  "A",
+  "2.3786",
+  "2.416",
+  0.98452,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:17:28",
+  "@272",
+  "A",
+  "594.12",
+  "599.04",
+  0.99179,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:17:15",
+  "@1059",
+  "A",
+  "2.3786",
+  "2.416",
+  0.98452,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:17:03",
+  "@272",
+  "A",
+  "594.67",
+  "599.04",
+  0.9927,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:16:50",
+  "@272",
+  "A",
+  "594.67",
+  "599.95",
+  0.9912,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:16:38",
+  "@272",
+  "A",
+  "590.86",
+  "599.95",
+  0.98485,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:16:26",
+  "@272",
+  "A",
+  "590.86",
+  "599.95",
+  0.98485,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-15 23:15:21",
+  "@272",
+  "A",
+  "590.86",
+  "595.87",
+  0.99159,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-14 18:46:49",
+  "@1194",
+  "A",
+  "0.010468",
+  "0.010654",
+  0.98254,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-14 18:46:37",
+  "@1194",
+  "A",
+  "0.010468",
+  "0.010654",
+  0.98254,
+  "insufficientSpotBalanceRejected"
+ ],
+ [
+  "12-14 18:46:25",
+  "@1194",
+  "A",
+  "0.010468",
+  "0.010654",
+  0.98254,
+  "insufficientSpotBalanceRejected"
+ ]
+]

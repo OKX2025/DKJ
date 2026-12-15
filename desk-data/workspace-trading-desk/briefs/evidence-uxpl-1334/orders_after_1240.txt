@@ -1,0 +1,38 @@
+12:44:43 @210   B tif=Ioc  px=  0.02654 origSz=   385.5 ro=False trig=False cloid=None oid=628869078773 | 12:44:43:filled / 12:44:43:open
+12:44:56 @207   A tif=Ioc  px=   58.408 origSz=    0.16 ro=False trig=False cloid=None oid=628869177512 | 12:44:56:insufficientSpotBalanceRejected
+12:45:09 @700   A tif=Ioc  px=  0.32169 origSz=   30.77 ro=False trig=False cloid=None oid=628869292756 | 12:45:09:insufficientSpotBalanceRejected
+12:45:21 @700   A tif=Ioc  px=  0.32167 origSz=   30.77 ro=False trig=False cloid=None oid=628869417086 | 12:45:21:insufficientSpotBalanceRejected
+12:45:34 @207   A tif=Ioc  px=   58.372 origSz=    0.16 ro=False trig=False cloid=None oid=628869519567 | 12:45:34:insufficientSpotBalanceRejected
+12:45:47 @207   A tif=Ioc  px=   58.368 origSz=    0.16 ro=False trig=False cloid=None oid=628869657285 | 12:45:47:insufficientSpotBalanceRejected
+12:45:59 @207   A tif=Ioc  px=   58.368 origSz=    0.16 ro=False trig=False cloid=None oid=628869756750 | 12:45:59:insufficientSpotBalanceRejected
+12:46:11 @207   A tif=Ioc  px=   58.368 origSz=    0.16 ro=False trig=False cloid=None oid=628869873527 | 12:46:11:insufficientSpotBalanceRejected
+12:46:24 @207   A tif=Ioc  px=   58.368 origSz=    0.16 ro=False trig=False cloid=None oid=628870005351 | 12:46:24:insufficientSpotBalanceRejected
+12:46:37 @700   A tif=Ioc  px=  0.32162 origSz=   30.78 ro=False trig=False cloid=None oid=628870153128 | 12:46:37:insufficientSpotBalanceRejected
+12:46:50 @700   A tif=Ioc  px=  0.32171 origSz=   30.77 ro=False trig=False cloid=None oid=628870280897 | 12:46:50:insufficientSpotBalanceRejected
+12:47:03 @700   A tif=Ioc  px=  0.32171 origSz=   30.77 ro=False trig=False cloid=None oid=628870403360 | 12:47:03:insufficientSpotBalanceRejected
+12:47:15 @700   A tif=Ioc  px=  0.32171 origSz=   30.77 ro=False trig=False cloid=None oid=628870509915 | 12:47:15:insufficientSpotBalanceRejected
+12:47:27 @207   A tif=Ioc  px=   57.961 origSz=    0.17 ro=False trig=False cloid=None oid=628870639740 | 12:47:27:insufficientSpotBalanceRejected
+12:47:39 @207   A tif=Ioc  px=   57.961 origSz=    0.17 ro=False trig=False cloid=None oid=628870729711 | 12:47:39:insufficientSpotBalanceRejected
+12:47:51 @207   A tif=Ioc  px=   57.955 origSz=    0.17 ro=False trig=False cloid=None oid=628870845650 | 12:47:51:insufficientSpotBalanceRejected
+12:48:03 @207   A tif=Ioc  px=    57.96 origSz=    0.17 ro=False trig=False cloid=None oid=628870956043 | 12:48:03:insufficientSpotBalanceRejected
+12:48:15 @207   A tif=Ioc  px=    57.96 origSz=    0.17 ro=False trig=False cloid=None oid=628871080604 | 12:48:15:insufficientSpotBalanceRejected
+12:48:27 @207   A tif=Ioc  px=   58.005 origSz=    0.17 ro=False trig=False cloid=None oid=628871187541 | 12:48:27:insufficientSpotBalanceRejected
+12:48:39 @207   A tif=Ioc  px=   58.005 origSz=    0.17 ro=False trig=False cloid=None oid=628871309376 | 12:48:39:insufficientSpotBalanceRejected
+12:48:51 @207   A tif=Ioc  px=   57.972 origSz=    0.17 ro=False trig=False cloid=None oid=628871471381 | 12:48:51:insufficientSpotBalanceRejected
+12:49:03 @207   A tif=Ioc  px=   57.466 origSz=    0.17 ro=False trig=False cloid=None oid=628871581035 | 12:49:03:insufficientSpotBalanceRejected
+12:49:03 @207   A tif=Ioc  px=   57.969 origSz=    0.17 ro=False trig=False cloid=None oid=628871581027 | 12:49:03:insufficientSpotBalanceRejected
+12:49:15 @207   A tif=Ioc  px=   57.969 origSz=    0.17 ro=False trig=False cloid=None oid=628871699921 | 12:49:15:insufficientSpotBalanceRejected
+12:49:27 @207   A tif=Ioc  px=   57.964 origSz=    0.17 ro=False trig=False cloid=None oid=628871801229 | 12:49:27:insufficientSpotBalanceRejected
+12:49:39 @207   A tif=Ioc  px=   57.963 origSz=    0.17 ro=False trig=False cloid=None oid=628871904866 | 12:49:39:insufficientSpotBalanceRejected
+12:49:51 @207   A tif=Ioc  px=   57.947 origSz=    0.17 ro=False trig=False cloid=None oid=628871990115 | 12:49:51:insufficientSpotBalanceRejected
+12:50:03 @207   A tif=Ioc  px=     58.0 origSz=    0.17 ro=False trig=False cloid=None oid=628872103443 | 12:50:03:insufficientSpotBalanceRejected
+12:50:15 @1193  B tif=Ioc  px=   332.48 origSz= 0.03037 ro=False trig=False cloid=None oid=628872211261 | 12:50:15:minTradeNtlRejected
+12:50:27 @1193  B tif=Ioc  px=   332.26 origSz= 0.03039 ro=False trig=False cloid=None oid=628872320048 | 12:50:27:minTradeNtlRejected
+12:50:39 @1193  B tif=Ioc  px=   332.26 origSz= 0.03039 ro=False trig=False cloid=None oid=628872431016 | 12:50:39:minTradeNtlRejected
+12:50:51 @1193  B tif=Ioc  px=   332.26 origSz= 0.03039 ro=False trig=False cloid=None oid=628872561510 | 12:50:51:minTradeNtlRejected
+12:51:04 @1193  B tif=Ioc  px=    331.9 origSz= 0.03043 ro=False trig=False cloid=None oid=628872675564 | 12:51:04:filled / 12:51:04:open
+12:59:15 @1193  A tif=Ioc  px=   328.92 origSz= 0.03041 ro=False trig=False cloid=None oid=628877035156 | 12:59:15:filled / 12:59:15:open
+12:59:32 @1193  B tif=Ioc  px=    335.7 origSz= 0.03008 ro=False trig=False cloid=None oid=628877194356 | 12:59:32:filled / 12:59:32:open
+13:34:04 @1193  A tif=Ioc  px=   325.05 origSz= 0.03006 ro=False trig=False cloid=None oid=628899856585 | 13:34:04:filled / 13:34:04:open
+13:34:15 @210   A tif=Ioc  px= 0.025632 origSz=   385.2 ro=False trig=False cloid=None oid=628899989544 | 13:34:15:filled / 13:34:15:open
+13:34:29 @1193  B tif=Ioc  px=   331.87 origSz= 0.03049 ro=False trig=False cloid=None oid=628900115775 | 13:34:29:filled / 13:34:29:open
