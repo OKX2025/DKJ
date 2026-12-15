@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-08 14:11:48",
+  "hxmr": {
+    "coin": "HXMR",
+    "total": "0.030477601",
+    "hold": "0.0",
+    "entryNtl": "10.05768609"
+  },
+  "usdc": {
+    "coin": "USDC",
+    "total": "9.97726585",
+    "hold": "0.0",
+    "entryNtl": "0.0"
+  },
+  "frontend_n": 0,
+  "open_n": 0,
+  "frontend": [],
+  "opens": []
+}

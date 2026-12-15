@@ -1,0 +1,23 @@
+{
+  "collected_at_unix": 1796634227.7346613,
+  "count": 1,
+  "tokens": [
+    {
+      "signature": "2JwLXmYYiN8s4FSu9x4eHkuTrQdSVYQAvT2MoG2ZSWcemsQXP4UsWURuwjRbD2Fk6PgqfuiKU7gGL3pEKHpVQwyB",
+      "mint": "5Jwz4pyZW2zP1qyMJiSn3pWjowg8v6pnUzLqTvg6pump",
+      "traderPublicKey": "6QXWQPJLsGccXCG188mgdDaLsqDdvpoPyPFuKe7CAV1F",
+      "txType": "create",
+      "initialBuy": 2115327.702796,
+      "solAmount": 0.059259258,
+      "bondingCurveKey": "R6dornjYq6wCHVCPCPrhkJmSR6vq5HHawUvTeDD6sLL",
+      "vTokensInBondingCurve": 1070884672.297204,
+      "vSolInBondingCurve": 30.059259257999976,
+      "marketCapSol": 28.069557848389476,
+      "name": "Feral Specter",
+      "symbol": "FERSPE",
+      "uri": "https://ipfs.io/ipfs/QmUagRfNKZ1euHSuo2WLw1vtVkm7KqGJY9MTb2Kcxa3CXw",
+      "is_mayhem_mode": true,
+      "pool": "pump"
+    }
+  ]
+}

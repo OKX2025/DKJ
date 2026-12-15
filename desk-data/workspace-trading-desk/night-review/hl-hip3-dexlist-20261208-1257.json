@@ -1,0 +1,15 @@
+{
+  "note": "HIP-3 builder perp dexes clearinghouseState/frontendOpenOrders for main account (read-only)",
+  "dexes": [
+    "xyz",
+    "flx",
+    "vntl",
+    "hyna",
+    "km",
+    "abcd",
+    "cash",
+    "para",
+    "mkts",
+    "io"
+  ]
+}

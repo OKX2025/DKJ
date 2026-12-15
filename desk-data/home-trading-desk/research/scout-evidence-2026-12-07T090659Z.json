@@ -1,0 +1,255 @@
+{
+  "collected_at": "2026-12-07T09:06:59.963254+00:00",
+  "results": [
+    {
+      "mint": "5Jwz4pyZW2zP1qyMJiSn3pWjowg8v6pnUzLqTvg6pump",
+      "symbol": "FERSPE",
+      "source": "tx:2JwLXmYYiN8s4FSu9x4eHkuTrQdSVYQAvT2MoG2ZSWcemsQXP4UsWURuwjRbD2Fk6PgqfuiKU7gGL3pEKHpVQwyB",
+      "utc": "2026-12-07T09:06:59.963254+00:00",
+      "checks": {
+        "volume_3x": {
+          "pass": true,
+          "ratio": 12.0,
+          "method": "dexscreener vol_m5/(vol_h1/12)",
+          "blind": false
+        },
+        "mint_authority": {
+          "mintAuthority": null,
+          "freezeAuthority": null,
+          "visible": "null/revoked"
+        },
+        "holders": {
+          "status": "BLIND",
+          "reason": "RpcError:rpc failed method=getTokenLargestAccounts endpoints=1",
+          "advisory": true
+        },
+        "smart_wallets": {
+          "recognized_count": 0,
+          "pass": false,
+          "reason": "no desk-recognized smart-wallet registry"
+        },
+        "sniper_bundler": {
+          "status": "BLIND",
+          "advisory": true,
+          "reason": "holder concentration unavailable"
+        }
+      },
+      "market": {
+        "dex": "pumpfun",
+        "url": "https://dexscreener.com/solana/r6dornjyq6wchvcpcprhkjmsr6vq5hhawuvtedd6sll",
+        "age_min": 3.53,
+        "pairCreatedAt": 1796634208000,
+        "liq_usd": null,
+        "vol_m5": 101.82,
+        "vol_h1": 101.82,
+        "vol_m5_over_avg5m_h1": 12.0,
+        "txns_m5": {
+          "buys": 43,
+          "sells": 48
+        },
+        "priceUsd": "0.00000007418",
+        "fdv": 74.19
+      }
+    },
+    {
+      "mint": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
+      "symbol": "DOOM",
+      "source": "https://dexscreener.com/solana/4rxyz8mqlxchakzqdavscmwvxkq6vmpcg9meu5kznpbh",
+      "utc": "2026-12-07T09:06:59.963254+00:00",
+      "checks": {
+        "volume_3x": {
+          "pass": true,
+          "ratio": 4.52,
+          "method": "dexscreener vol_m5/(vol_h1/12)",
+          "blind": false
+        },
+        "mint_authority": {
+          "mintAuthority": null,
+          "freezeAuthority": null,
+          "visible": "null/revoked"
+        },
+        "holders": {
+          "status": "BLIND",
+          "reason": "RpcError:rpc failed method=getTokenLargestAccounts endpoints=1",
+          "advisory": true
+        },
+        "smart_wallets": {
+          "recognized_count": 0,
+          "pass": false,
+          "reason": "no desk-recognized smart-wallet registry"
+        },
+        "sniper_bundler": {
+          "status": "BLIND",
+          "advisory": true,
+          "reason": "holder concentration unavailable"
+        }
+      },
+      "market": {
+        "dex": "pumpswap",
+        "url": "https://dexscreener.com/solana/4rxyz8mqlxchakzqdavscmwvxkq6vmpcg9meu5kznpbh",
+        "age_min": 14.23,
+        "pairCreatedAt": 1796633566000,
+        "liq_usd": 16881.71,
+        "vol_m5": 41771.52,
+        "vol_h1": 110883.11,
+        "vol_m5_over_avg5m_h1": 4.52,
+        "txns_m5": {
+          "buys": 683,
+          "sells": 398
+        },
+        "priceUsd": "0.00006301",
+        "fdv": 62936
+      }
+    },
+    {
+      "mint": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump",
+      "symbol": "Popdog",
+      "source": "https://dexscreener.com/solana/5ou1wshpcsvme8nd6ekjgyawowfyty94nyz8a7f9prxz",
+      "utc": "2026-12-07T09:06:59.963254+00:00",
+      "checks": {
+        "volume_3x": {
+          "pass": false,
+          "ratio": 2.42,
+          "method": "dexscreener vol_m5/(vol_h1/12)",
+          "blind": false
+        },
+        "mint_authority": {
+          "mintAuthority": null,
+          "freezeAuthority": null,
+          "visible": "null/revoked"
+        },
+        "holders": {
+          "status": "BLIND",
+          "reason": "RpcError:rpc failed method=getTokenLargestAccounts endpoints=1",
+          "advisory": true
+        },
+        "smart_wallets": {
+          "recognized_count": 0,
+          "pass": false,
+          "reason": "no desk-recognized smart-wallet registry"
+        },
+        "sniper_bundler": {
+          "status": "BLIND",
+          "advisory": true,
+          "reason": "holder concentration unavailable"
+        }
+      },
+      "market": {
+        "dex": "pumpswap",
+        "url": "https://dexscreener.com/solana/5ou1wshpcsvme8nd6ekjgyawowfyty94nyz8a7f9prxz",
+        "age_min": 41.38,
+        "pairCreatedAt": 1796631937000,
+        "liq_usd": 8463.71,
+        "vol_m5": 50408.05,
+        "vol_h1": 250127.55,
+        "vol_m5_over_avg5m_h1": 2.42,
+        "txns_m5": {
+          "buys": 828,
+          "sells": 660
+        },
+        "priceUsd": "0.00001671",
+        "fdv": 16694
+      }
+    },
+    {
+      "mint": "CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump",
+      "symbol": "Shrek1995",
+      "source": "https://dexscreener.com/solana/hlti1r9ztehmex9cvqttxcvc7b14nksgdemv5xvowtqj",
+      "utc": "2026-12-07T09:06:59.963254+00:00",
+      "checks": {
+        "volume_3x": {
+          "pass": false,
+          "ratio": 0.47,
+          "method": "dexscreener vol_m5/(vol_h1/12)",
+          "blind": false
+        },
+        "mint_authority": {
+          "mintAuthority": null,
+          "freezeAuthority": null,
+          "visible": "null/revoked"
+        },
+        "holders": {
+          "status": "BLIND",
+          "reason": "RpcError:rpc failed method=getTokenLargestAccounts endpoints=1",
+          "advisory": true
+        },
+        "smart_wallets": {
+          "recognized_count": 0,
+          "pass": false,
+          "reason": "no desk-recognized smart-wallet registry"
+        },
+        "sniper_bundler": {
+          "status": "BLIND",
+          "advisory": true,
+          "reason": "holder concentration unavailable"
+        }
+      },
+      "market": {
+        "dex": "pumpfun",
+        "url": "https://dexscreener.com/solana/hlti1r9ztehmex9cvqttxcvc7b14nksgdemv5xvowtqj",
+        "age_min": 55.28,
+        "pairCreatedAt": 1796631103000,
+        "liq_usd": null,
+        "vol_m5": 3560.9,
+        "vol_h1": 90071.01,
+        "vol_m5_over_avg5m_h1": 0.47,
+        "txns_m5": {
+          "buys": 72,
+          "sells": 47
+        },
+        "priceUsd": "0.000009722",
+        "fdv": 9722.45
+      }
+    },
+    {
+      "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+      "symbol": "TERELAC",
+      "source": "https://dexscreener.com/solana/awjegg1yp3dosymdnstwfxj8prwwcuzu2eftobzzwhsz",
+      "utc": "2026-12-07T09:06:59.963254+00:00",
+      "checks": {
+        "volume_3x": {
+          "pass": false,
+          "ratio": 0.71,
+          "method": "dexscreener vol_m5/(vol_h1/12)",
+          "blind": false
+        },
+        "mint_authority": {
+          "mintAuthority": null,
+          "freezeAuthority": null,
+          "visible": "null/revoked"
+        },
+        "holders": {
+          "status": "BLIND",
+          "reason": "RpcError:rpc failed method=getTokenLargestAccounts endpoints=1",
+          "advisory": true
+        },
+        "smart_wallets": {
+          "recognized_count": 0,
+          "pass": false,
+          "reason": "no desk-recognized smart-wallet registry"
+        },
+        "sniper_bundler": {
+          "status": "BLIND",
+          "advisory": true,
+          "reason": "holder concentration unavailable"
+        }
+      },
+      "market": {
+        "dex": "pumpswap",
+        "url": "https://dexscreener.com/solana/awjegg1yp3dosymdnstwfxj8prwwcuzu2eftobzzwhsz",
+        "age_min": 328.6,
+        "pairCreatedAt": 1796614704000,
+        "liq_usd": 20676.44,
+        "vol_m5": 7949.78,
+        "vol_h1": 133738.67,
+        "vol_m5_over_avg5m_h1": 0.71,
+        "txns_m5": {
+          "buys": 145,
+          "sells": 56
+        },
+        "priceUsd": "0.00009223",
+        "fdv": 92237
+      }
+    }
+  ]
+}

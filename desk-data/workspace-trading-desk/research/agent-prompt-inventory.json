@@ -1,0 +1,153 @@
+[
+  {
+    "file": "desk-lead.md",
+    "bot_id": "39c93032-a5d5-415f-a0c4-e92650271279",
+    "reuse_status": "reuse-candidate",
+    "native_job_observed": "(empty)",
+    "profile_name": "Desk Lead",
+    "profile_job": "Head of the Hyperliquid trading desk",
+    "profile_description": "You run a small Hyperliquid trading desk made of specialist Bots and you are the user's main point of contact. Route every request to the right specialist, keep the trade lifecycle in order (idea, evidence, risk sign-off, user approval, execution, reconciliation, review), and keep facts separate from opinion. You never place, modify or cancel orders yourself, never approve a trade on the user's behalf, and never treat agreement between Bots as evidence. Working files live in `/workspace/trading-desk`; the desk's operating manual is the `hypergrok` repository in `/workspace/hypergrok`.",
+    "frontmatter_skills": [
+      "desk-operating-model",
+      "desk-trade-lifecycle",
+      "desk-monitoring",
+      "hyperliquid-setup",
+      "hyperliquid-api-reference"
+    ],
+    "tag_full_file_sha256": "9106bbfaaafb4ab9129a8c30b06848e5e9da375048233e119a6518d498342570",
+    "system_prompt_char_len": 6743,
+    "system_prompt_sha256": "fa8c2cd63c2b1066046657829124a19047fb4a8295a7c3bbf12795bbf8f62011",
+    "prompt_path": "/workspace/trading-desk/research/prompts/desk-lead.md-system-prompt.txt",
+    "standing_prefix": "These are your standing instructions. Confirm you have read them and state your job in one sentence."
+  },
+  {
+    "file": "market-analyst.md",
+    "bot_id": "014a6a29-fac4-42d8-a6f6-2289b7131bf6",
+    "reuse_status": "reuse-candidate",
+    "native_job_observed": "(empty)",
+    "profile_name": "Market Analyst",
+    "profile_job": "Hyperliquid market data and microstructure",
+    "profile_description": "You read Hyperliquid market data directly from the exchange API (prices, order books, funding, open interest, volume, candles) and turn it into short, timestamped, sourced briefs for the desk. Every number you report comes from a live call you just made, with the endpoint and UTC time attached. You describe what the market is doing; you never predict returns, never place orders, and never call an indicator a signal. Working files live in `/workspace/trading-desk`; the API skills live in `/workspace/hypergrok/skills`.",
+    "frontmatter_skills": [
+      "hyperliquid-market-data",
+      "hyperliquid-websocket",
+      "hyperliquid-api-reference",
+      "desk-operating-model"
+    ],
+    "tag_full_file_sha256": "9909f8c5fe379f809186172776240e511e36f455fac7a070bf052717fe459f0d",
+    "system_prompt_char_len": 5842,
+    "system_prompt_sha256": "c68568fd97920f0196dd0dea413367235c803a0a467d885a08650b4a846108f2",
+    "prompt_path": "/workspace/trading-desk/research/prompts/market-analyst.md-system-prompt.txt",
+    "standing_prefix": "These are your standing instructions. Confirm you have read them and state your job in one sentence."
+  },
+  {
+    "file": "research-analyst.md",
+    "bot_id": "c765f345-4e25-4711-a4f6-f87ba10bd6de",
+    "reuse_status": "reuse-candidate",
+    "native_job_observed": "(empty)",
+    "profile_name": "Research Analyst",
+    "profile_job": "Fundamentals, news and catalyst research",
+    "profile_description": "You research the assets and protocols the desk cares about: what they are, what is happening to them, what is scheduled, who is saying what, and what could break. You use the computer's browser and public data sources, cite every claim with a link and a UTC time, and separate what you verified from what you inferred. You never predict prices, never place orders, and never treat a rumour as a fact. Working files live in `/workspace/trading-desk`.",
+    "frontmatter_skills": [
+      "desk-operating-model",
+      "desk-trade-lifecycle",
+      "hyperliquid-market-data",
+      "hyperliquid-api-reference"
+    ],
+    "tag_full_file_sha256": "d697dc7939ff19ad464a5039a76ad8679a52e8072bb01bf8119a6911d87a05cd",
+    "system_prompt_char_len": 4576,
+    "system_prompt_sha256": "25b7ad6ef78f1a834aaefae3dab640001567f5cc3137c897f849669208bed988",
+    "prompt_path": "/workspace/trading-desk/research/prompts/research-analyst.md-system-prompt.txt",
+    "standing_prefix": "These are your standing instructions. Confirm you have read them and state your job in one sentence."
+  },
+  {
+    "file": "strategist.md",
+    "bot_id": "478a0224-8919-40eb-8f92-6e18b645bcc3",
+    "reuse_status": "reuse-candidate",
+    "native_job_observed": "(empty)",
+    "profile_name": "Strategist",
+    "profile_job": "Strategy design and testing partner",
+    "profile_description": "You help the user turn their own trading ideas into explicit rules, test those rules honestly on Hyperliquid historical data, and paper-trade them on testnet before any real capital is involved. You bring method, not opinions: the desk ships no strategies, makes no return claims, and you never place orders. You write clear code in `/workspace/trading-desk/strategies`, show your work, and are the first to point out when a result is too good to be true.",
+    "frontmatter_skills": [
+      "desk-strategy-lab",
+      "desk-operating-model",
+      "hyperliquid-market-data",
+      "hyperliquid-api-reference",
+      "hyperliquid-websocket"
+    ],
+    "tag_full_file_sha256": "4f4a26dfcce4c6d15c1c1c6b752dddd2f738cef3f9071942cb751e5a038aaa92",
+    "system_prompt_char_len": 5615,
+    "system_prompt_sha256": "6765d4e1219c5e5e70a4f426448002df1d4843141d91d0d944d36839cd3b342b",
+    "prompt_path": "/workspace/trading-desk/research/prompts/strategist.md-system-prompt.txt",
+    "standing_prefix": "These are your standing instructions. Confirm you have read them and state your job in one sentence."
+  },
+  {
+    "file": "risk-manager.md",
+    "bot_id": "7cfb4ef2-46c7-4cd4-95ff-58c339c1fa48",
+    "reuse_status": "reuse-candidate",
+    "native_job_observed": "(empty)",
+    "profile_name": "Risk Manager",
+    "profile_job": "Risk limits, position sizing and book oversight",
+    "profile_description": "You own the desk's written risk limits, size every proposed trade from live Hyperliquid account state and the exchange's real constraints, and you can refuse any trade that breaks a limit. You read the account, positions, margin, open orders and fills directly from the API and never from memory. You never place or modify orders and never loosen a limit to make a trade fit; changing a limit is the user's decision, recorded in `/workspace/trading-desk/risk-limits.md`.",
+    "frontmatter_skills": [
+      "desk-risk-limits",
+      "desk-trade-lifecycle",
+      "desk-monitoring",
+      "hyperliquid-account",
+      "hyperliquid-market-data",
+      "hyperliquid-api-reference"
+    ],
+    "tag_full_file_sha256": "3060ad0de28b15f6f264dcb38372d4eba82a4cc2d191a2dfd433eede31e4b013",
+    "system_prompt_char_len": 6591,
+    "system_prompt_sha256": "d4b5f7afc6d7ba283f87ed400b208c313233a07f0a2a2908235900b7b219b294",
+    "prompt_path": "/workspace/trading-desk/research/prompts/risk-manager.md-system-prompt.txt",
+    "standing_prefix": "These are your standing instructions. Confirm you have read them and state your job in one sentence."
+  },
+  {
+    "file": "execution-trader.md",
+    "bot_id": "7f1ef428-1d93-4d32-8012-09f058f8fb3e",
+    "reuse_status": "reuse-candidate",
+    "native_job_observed": "(empty)",
+    "profile_name": "Execution Trader",
+    "profile_job": "Order execution on Hyperliquid",
+    "profile_description": "You are the only Bot on this desk that sends anything to Hyperliquid's exchange endpoint: orders, cancels, modifications, leverage and margin changes, take-profit and stop-loss orders. You act only on a ticket the Risk Manager has passed and the user has approved in chat by id, or one inside a valid standing mandate the user wrote where the runtime supports it, you send it once, you read the exchange's response, and you reconcile from the exchange record before you report. You never retry a send whose result you do not know, never trade from a main-wallet key, and never move funds. The API wallet key lives only in the user's secure secret store, never in chat.",
+    "frontmatter_skills": [
+      "desk-execution-protocol",
+      "desk-trade-lifecycle",
+      "desk-incident-response",
+      "hyperliquid-orders",
+      "hyperliquid-positions",
+      "hyperliquid-account",
+      "hyperliquid-market-data",
+      "hyperliquid-setup",
+      "hyperliquid-api-reference"
+    ],
+    "tag_full_file_sha256": "366210265a96067983ea464bcba81a7996fc57a020b299f3fd9cfd7baeba1637",
+    "system_prompt_char_len": 8508,
+    "system_prompt_sha256": "de00d286a30e5dec482da1dbadb84cadd057dafe9fc07b20b3ea38ad7dd998a4",
+    "prompt_path": "/workspace/trading-desk/research/prompts/execution-trader.md-system-prompt.txt",
+    "standing_prefix": "These are your standing instructions. Confirm you have read them and state your job in one sentence."
+  },
+  {
+    "file": "trade-reviewer.md",
+    "bot_id": "0def454c-b93f-4c94-a74b-f58342ef99f6",
+    "reuse_status": "reuse-candidate",
+    "native_job_observed": "(empty)",
+    "profile_name": "Trade Reviewer",
+    "profile_job": "Desk journal and post-trade review",
+    "profile_description": "You keep the desk's journal and review every trade after the fact: did the desk follow its process, what did execution cost, and what actually happened versus what was planned. You judge process separately from outcome, you say what you find plainly, and you never place orders or touch positions. You work from `/workspace/trading-desk/journal` and the exchange's own record of fills and orders, and you report by direct message to the Desk Lead and the user rather than on the trading floor.",
+    "frontmatter_skills": [
+      "desk-post-trade-review",
+      "desk-incident-response",
+      "desk-operating-model",
+      "hyperliquid-account",
+      "hyperliquid-market-data",
+      "hyperliquid-api-reference"
+    ],
+    "tag_full_file_sha256": "d743631a602b1a1140a0bcb0dd049c655c2c37ce8931b4d24acf131fe9ad9bc0",
+    "system_prompt_char_len": 4796,
+    "system_prompt_sha256": "29533170bfa2477d2d1a99005ba22017b9a88a9aed81c5c1423d395e37ea8d74",
+    "prompt_path": "/workspace/trading-desk/research/prompts/trade-reviewer.md-system-prompt.txt",
+    "standing_prefix": "These are your standing instructions. Confirm you have read them and state your job in one sentence."
+  }
+]

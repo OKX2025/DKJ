@@ -1,0 +1,14 @@
+12-08 10:08:43 @210   Sell Ioc fill=0.025824  limit=0.025573  ratio=0.99028 sz=402.2 closedPnl=0.08150825 fee=0.00697966 USDC
+12-08 10:20:57 @1193  Sell Ioc fill=323.51    limit=320.77    ratio=0.99153 sz=0.03051 closedPnl=-0.14185704 fee=0.00663283 USDC
+12-08 10:23:05 @243   Buy  Ioc fill=0.0079907 limit=0.0082306 ratio=1.03002 sz=1261.4 closedPnl=0.0 fee=0.84766 UMON
+12-08 10:23:33 @243   Sell Ioc fill=0.0079    limit=0.0078111 ratio=0.98875 sz=1260.5 closedPnl=-0.12110046 fee=0.00669174 USDC
+12-08 11:23:05 @210   Buy  Ioc fill=0.026384  limit=0.026677  ratio=1.01111 sz=386.5 closedPnl=0.0 fee=0.259727 UXPL
+12-08 12:24:21 @210   Sell Ioc fill=0.026008  limit=0.025751  ratio=0.99012 sz=386.3 closedPnl=-0.15202767 fee=0.00675151 USDC
+12-08 12:44:43 @210   Buy  Ioc fill=0.026305  limit=0.02654   ratio=1.00893 sz=385.5 closedPnl=0.0 fee=0.259055 UXPL
+12-08 12:51:04 @1193  Buy  Ioc fill=328.97    limit=331.9     ratio=1.00891 sz=0.03043 closedPnl=0.0 fee=0.0000204489 HXMR
+12-08 12:59:15 @1193  Sell Ioc fill=332.36    limit=328.92    ratio=0.98965 sz=0.03041 closedPnl=0.09637176 fee=0.00679194 USDC
+12-08 12:59:32 @1193  Buy  Ioc fill=332.76    limit=335.7     ratio=1.00884 sz=0.03008 closedPnl=0.0 fee=0.0000202137 HXMR
+12-08 13:34:04 @1193  Sell Ioc fill=328.34    limit=325.05    ratio=0.98998 sz=0.03006 closedPnl=-0.13956006 fee=0.00663257 USDC
+12-08 13:34:15 @210   Sell Ioc fill=0.025887  limit=0.025632  ratio=0.99015 sz=385.2 closedPnl=-0.16783015 fee=0.00670096 USDC
+12-08 13:34:29 @1193  Buy  Ioc fill=329.78    limit=331.87    ratio=1.00634 sz=0.03049 closedPnl=0.0 fee=0.0000204892 HXMR
+count 13
